@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/liodali/maps-core.git",
       "state" : {
-        "revision" : "62ca996063bc0338d4e3a3a978b5ec5c24a9c4b0",
-        "version" : "4.0.1-spm.2"
+        "revision" : "adf17d247bd064808123461a95e4fdc97643cbb5",
+        "version" : "4.0.1-spm.3"
       }
     },
     {

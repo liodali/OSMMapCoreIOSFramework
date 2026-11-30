@@ -1,5 +1,5 @@
 // swift-tools-version:6.2
-// Release: 0.9.2. SwiftPM derives the package version from its Git tag.
+// Release: 0.9.3. SwiftPM derives the package version from its Git tag.
 import PackageDescription
 
 let package = Package(
@@ -12,9 +12,9 @@ let package = Package(
     .library(name: "OSMFlutterFramework", targets: ["OSMFlutterFramework"])
   ],
   dependencies: [
-    // MapCore 4.0.0 with stable remote djinni resolution (upstream issue #929)
-    // and an AppKit fallback for indexed PNG tiles.
-    .package(url: "https://github.com/liodali/maps-core.git", exact: "4.0.1-spm.2"),
+    // MapCore 4.0.0 with stable remote djinni resolution (upstream issue #929),
+    // an AppKit fallback for indexed PNG tiles, and macOS long-press detection.
+    .package(url: "https://github.com/liodali/maps-core.git", exact: "4.0.1-spm.3"),
     .package(url: "https://github.com/raphaelmor/Polyline.git", from: "5.1.0"),
   ],
   targets: [
