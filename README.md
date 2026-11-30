@@ -84,8 +84,8 @@ sandboxed, `com.apple.security.personal-information.location`. iOS hosts retain
 not in package resources. macOS reports heading as zero and uses a fixed marker;
 location denial does not prevent the rest of the map from working.
 
-Mouse clicks, dragging, wheel/pinch zoom use MapCore's AppKit support. Programmatic
-rotation is shared; native rotation gestures, hover, and long-press behavior
+Mouse clicks, dragging, wheel/pinch zoom, and long presses use MapCore's AppKit
+support. Programmatic rotation is shared; native rotation gestures and hover
 are not provided by the pinned MapCore AppKit adapter. Intel/AMD runtime graphics
 and moving between Retina/non-Retina displays still require device validation.
 The separate Flutter plugin has not been ported by this change.
@@ -179,10 +179,11 @@ struct MapView: UIViewControllerRepresentable {
 
 The package currently resolves MapCore 4.0.0 through the
 [`liodali/maps-core`](https://github.com/liodali/maps-core) fork (tag
-`4.0.1-spm.2`) because the upstream tag is unresolvable via SwiftPM on
+`4.0.1-spm.3`) because the upstream tag is unresolvable via SwiftPM on
 Xcode 16.4+/26.x ([openmobilemaps/maps-core#929](https://github.com/openmobilemaps/maps-core/issues/929)).
-The fork only changes dependency resolution; it will be dropped in favor of
-the official package once upstream ships a fixed release.
+Besides stable dependency resolution, the fork decodes indexed PNG tiles as RGBA
+on macOS and forwards raw mouse events so the engine detects long presses
+(hit-tested at the press start position).
 
 ## CocoaPods (suspended)
 

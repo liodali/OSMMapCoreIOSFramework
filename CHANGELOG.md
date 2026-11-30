@@ -1,3 +1,7 @@
+## 0.9.3
+
+- Bump the MapCore fork to `4.0.1-spm.3`: the AppKit adapter now forwards raw mouse events so the engine's long-press detection works on macOS, and long presses are hit-tested at the press start position instead of where the pointer drifted. The existing map and marker long-press callbacks now fire on native macOS; iOS and Catalyst behavior is unchanged.
+
 ## 0.9.2
 
 - Correct latitude/longitude assignment when converting geographic and projected rectangles to `BoundingBox`; normalize projected antimeridian endpoints without collapsing full-world spans.

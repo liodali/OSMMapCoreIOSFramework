@@ -750,7 +750,7 @@
 			repositoryURL = "https://github.com/liodali/maps-core.git";
 			requirement = {
 				kind = exactVersion;
-				version = "4.0.1-spm.2";
+				version = "4.0.1-spm.3";
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
